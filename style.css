@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+}
+
+.container {
+    width: 100%;
+    padding-top: 50px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+    display: flex;
+}
+
+.divleft {
+    width: 25%;
+    border: 1px solid white;
+    border-radius: 15px;
+    padding-left: 25px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+    height: 100%;
+}
+.divright {
+    width: 70%;
+    padding-left: 25px;
+    padding-top: 70px;
+    float: left;
+}
+
+.experience {
+    background-color: #101010;
+    width: 100%;
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}

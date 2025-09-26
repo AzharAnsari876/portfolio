@@ -1,0 +1,19 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 24 Jul 2025 22:55:37 at http://127.0.0.1:8080/test/wordpress/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" http://127.0.0.1:8080/test/wordpress/ -O1 "C:\Users\AZHAR ANSARI\Downloads\BRG Semiconductor" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+22:58:49	Warning: 	Moved Permanently for 127.0.0.1:8080/test/wordpress/?p=553
+22:58:49	Warning: 	File has moved from 127.0.0.1:8080/test/wordpress/?p=553 to http://127.0.0.1:8080/test/wordpress/about-us/
+22:59:44	Warning: 	Moved Permanently for 127.0.0.1:8080/test/wordpress/?p=676
+22:59:44	Warning: 	File has moved from 127.0.0.1:8080/test/wordpress/?p=676 to http://127.0.0.1:8080/test/wordpress/authorized-line-card/
+22:59:44	Warning: 	Moved Permanently for 127.0.0.1:8080/test/wordpress/?p=741
+22:59:44	Warning: 	File has moved from 127.0.0.1:8080/test/wordpress/?p=741 to http://127.0.0.1:8080/test/wordpress/strong-sourcing/
+22:59:44	Warning: 	Moved Permanently for 127.0.0.1:8080/test/wordpress/?p=791
+22:59:44	Warning: 	File has moved from 127.0.0.1:8080/test/wordpress/?p=791 to http://127.0.0.1:8080/test/wordpress/contact-us/
+
+HTTrack Website Copier/3.49-2 mirror complete in 4 minutes 7 seconds : 134 links scanned, 129 files written (7087979 bytes overall) [7136828 bytes received at 28894 bytes/sec], 2.9 requests per connection
+(No errors, 8 warnings, 0 messages)
